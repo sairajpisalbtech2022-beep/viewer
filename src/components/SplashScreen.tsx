@@ -1,6 +1,6 @@
 import { CoverPagePresentation as CoverPage } from 'react-cover-page';
 
-import logo from '~/../assets/icons/splash.png';
+import SkybrushLogo from './SkybrushLogo';
 
 type SplashScreenProps = {
   readonly visible: boolean;
@@ -10,10 +10,10 @@ const SplashScreen = ({ visible = true }: SplashScreenProps) => (
   <CoverPage
     loading
     visible={visible}
-    icon={<img src={logo} width={96} height={96} alt='' />}
+    icon={<SkybrushLogo width={180} />}
     title={
       <span>
-        skybrush <b style={{ fontWeight: 400 }}>viewer</b>
+        Jugnu <b style={{ fontWeight: 400 }}>Studio</b>
       </span>
     }
   />
