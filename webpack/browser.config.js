@@ -36,7 +36,7 @@ const plugins = [
     meta: getHtmlMetaTags({ disableCSP: true }),
     template: path.resolve(projectRoot, 'index.html'),
     title:
-      'Skybrush Viewer | The Next-generation Drone Light Show Software Suite',
+      'Jugnu Studio | Jugnu Drone Shows',
   }),
 ];
 
