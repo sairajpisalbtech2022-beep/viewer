@@ -10,14 +10,14 @@ const overrides: ConfigOverrides = {
     reload: false,
   },
   io: {
-    localFiles: false,
+    localFiles: true,
   },
   modes: {
     deepLinking: true,
     validation: false,
   },
   startAutomatically: false,
-  useWelcomeScreen: false,
+  useWelcomeScreen: true,
 };
 
 export default overrides;
