@@ -38,7 +38,7 @@ const JugnuWorkspace = () => {
     const show = store.getState().show.data;
     if (!show) { setStatus('Open a show first.'); return; }
     const updated = { ...show, media: { ...show.media, audio: {
-      ...show.media?.audio, url, startTime: seconds, mediaType: 'audio/mpeg'
+      ...show.media?.audio, data: show.media?.audio?.data ?? new Uint8Array(0), url, startTime: seconds, mediaType: 'audio/mpeg'
     } } };
     store.dispatch(loadShowFromRequest({ show: updated, audio: url, source: { type: 'object' }, keepCameraPose: true, keepPlayhead: true }));
     setStatus('Music attached to show timeline');
