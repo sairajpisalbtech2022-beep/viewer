@@ -10,7 +10,7 @@ const getHtmlMetaTags = ({ disableCSP = false } = {}) => {
   const result = {
     charset: 'utf-8',
     description:
-      'Skybrush Viewer: The Next-generation Drone Light Show Software Suite',
+      'Jugnu Studio: Your Sky, Our Canvas',
     viewport:
       'initial-scale=1.0,maximum-scale=1.0,minimum-scale=1.0,user-scalable=no',
     'X-UA-Compatible': 'IE=edge',
