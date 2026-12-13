@@ -1,8 +1,17 @@
 <!doctype html>
 <html class="no-js" lang="en">
-  <head> </head>
+  <head>
+    <meta name="theme-color" content="#101010">
+    <style>
+      html,body{margin:0;background:#101010;color:#fff}
+      #jugnu-brand{position:fixed;top:12px;left:50%;transform:translateX(-50%);z-index:1000;pointer-events:none;text-align:center;padding:6px 16px;background:rgba(10,10,10,.78);border-radius:8px;font:600 14px system-ui,sans-serif;letter-spacing:.16em;color:#ff941f}
+      #jugnu-brand small{display:block;font-size:9px;letter-spacing:.08em;color:#ddd;margin-top:3px}
+      @media(max-width:600px){#jugnu-brand{top:5px;font-size:11px;padding:4px 8px}#jugnu-brand small{display:none}}
+    </style>
+  </head>
   <body>
     <div id="root"></div>
+    <div id="jugnu-brand" aria-label="Jugnu Studio">JUGNU STUDIO<small>Your Sky, Our Canvas</small></div>
   </body>
   <script>
     document.addEventListener('DOMContentLoaded', function () {
