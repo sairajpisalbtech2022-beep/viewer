@@ -55,7 +55,7 @@ const App = ({ initialShow }: AppProps) => {
               <>
                 <SplashScreen visible={!bootstrapped} />
                 <DragDropHandler />
-                <WindowTitleManager appName='Skybrush Viewer' />
+                <WindowTitleManager appName='Jugnu Studio' />
                 <CssBaseline />
                 <AppHotkeys />
                 <MainTopLevelView />
