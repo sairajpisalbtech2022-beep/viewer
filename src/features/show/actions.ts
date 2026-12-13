@@ -112,6 +112,23 @@ export const pickLocalFileAndLoadShow =
       if (filename) {
         dispatch(loadShowFromLocalFile(filename));
       }
+    } else {
+      const input = document.createElement('input');
+      input.type = 'file';
+      input.accept = '.skyc';
+      input.onchange = async () => {
+        const file = input.files?.[0];
+        if (file) {
+          try {
+            const buffer = Buffer.from(await file.arrayBuffer());
+            await dispatch(loadShowFromBuffer(buffer));
+          } catch (error) {
+            console.error('Unable to open show file', error);
+            window.alert('Unable to open show file: ' + String(error));
+          }
+        }
+      };
+      input.click();
     }
   };
 
