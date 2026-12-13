@@ -16,7 +16,7 @@ const overrides: ConfigOverrides = {
     deepLinking: true,
     validation: false,
   },
-  startAutomatically: false,
+  startAutomatically: true,
   useWelcomeScreen: true,
 };
 
