@@ -58,7 +58,7 @@ module.exports = merge(baseConfig, appConfiguration, {
       meta: getHtmlMetaTags(),
       template: path.resolve(projectRoot, 'index.html'),
       title:
-        'Skybrush Viewer | The Next-generation Drone Light Show Software Suite',
+        'Jugnu Studio | Jugnu Drone Shows',
     }),
 
     // Compress assets so we can serve them faster from Nginx
